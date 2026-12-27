@@ -2,7 +2,7 @@
 
 I'm an AI and cybersecurity developer in Karachi, Pakistan. I make assistants that show their sources, tools that catch attacks, networks that keep departments apart, and engineering models that run before anything is built.
 
-**[See my portfolio](https://sheikhabdullah02.github.io/)**, with 48 projects, pictures and results.
+**[See my portfolio](https://sheikhabdullah02.github.io/)**, with 52 projects, pictures and results.
 
 [Email](mailto:sheikhabdullah098760@gmail.com) | [LinkedIn](https://www.linkedin.com/in/sheikh-abdullah-4587b1247)
 
