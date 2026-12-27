@@ -2,7 +2,7 @@
 
 I'm an AI and cybersecurity developer in Karachi, Pakistan. I make assistants that show their sources, tools that catch attacks, networks that keep departments apart, and engineering models that run before anything is built.
 
-**[See my portfolio](https://sheikhabdullah02.github.io/)**, with 52 projects, pictures and results.
+**[See my portfolio](https://sheikhabdullah02.github.io/)**, with 53 projects, pictures and results.
 
 [Email](mailto:sheikhabdullah098760@gmail.com) | [LinkedIn](https://www.linkedin.com/in/sheikh-abdullah-4587b1247)
 
@@ -29,12 +29,13 @@ I'm an AI and cybersecurity developer in Karachi, Pakistan. I make assistants th
 
 ## More projects
 
-- Data and AI: [Exitlume](https://github.com/Sheikhabdullah02/exitlume), [Cartomancer](https://github.com/Sheikhabdullah02/cartomancer), [Affectometer](https://github.com/Sheikhabdullah02/affectometer), [Reelverdict](https://github.com/Sheikhabdullah02/reelverdict), [Sextant](https://github.com/Sheikhabdullah02/sextant), [Marginalia](https://github.com/Sheikhabdullah02/marginalia), [Motorvouch](https://github.com/Sheikhabdullah02/motorvouch), [Cardiokin](https://github.com/Sheikhabdullah02/cardiokin), [Ionowarden](https://github.com/Sheikhabdullah02/ionowarden)
+- Data and AI: [Exitlume](https://github.com/Sheikhabdullah02/exitlume), [Cartomancer](https://github.com/Sheikhabdullah02/cartomancer), [Affectometer](https://github.com/Sheikhabdullah02/affectometer), [Reelverdict](https://github.com/Sheikhabdullah02/reelverdict), [Shop reviews](https://github.com/Sheikhabdullah02/reelverdict/tree/main/shop-reviews), [Sextant](https://github.com/Sheikhabdullah02/sextant), [Marginalia](https://github.com/Sheikhabdullah02/marginalia), [Motorvouch](https://github.com/Sheikhabdullah02/motorvouch), [Cardiokin](https://github.com/Sheikhabdullah02/cardiokin), [Ionowarden](https://github.com/Sheikhabdullah02/ionowarden)
 - Images and vision: [Numeralith](https://github.com/Sheikhabdullah02/numeralith), [Tiltscape](https://github.com/Sheikhabdullah02/tiltscape), [Joulethrift](https://github.com/Sheikhabdullah02/joulethrift), [Foldatlas](https://github.com/Sheikhabdullah02/foldatlas)
 - Security: [Intruvane](https://github.com/Sheikhabdullah02/intruvane), [Fiduciward](https://github.com/Sheikhabdullah02/fiduciward), [Ironquill](https://github.com/Sheikhabdullah02/ironquill)
 - MATLAB: [Crestfall](https://github.com/Sheikhabdullah02/crestfall), [Siftwave](https://github.com/Sheikhabdullah02/siftwave), [Crosstide](https://github.com/Sheikhabdullah02/crosstide), [Voltreserve](https://github.com/Sheikhabdullah02/voltreserve), [Fulgurguard](https://github.com/Sheikhabdullah02/fulgurguard)
-- Engineering: [Gridloom](https://github.com/Sheikhabdullah02/gridloom), [Terravolt](https://github.com/Sheikhabdullah02/terravolt), [Resonaforge](https://github.com/Sheikhabdullah02/resonaforge), [Strataforge](https://github.com/Sheikhabdullah02/strataforge)
-- Software and cloud: [Weftmarket](https://github.com/Sheikhabdullah02/weftmarket), [Courtlore](https://github.com/Sheikhabdullah02/courtlore), [Slotsmith](https://github.com/Sheikhabdullah02/slotsmith), [Nodeweaver](https://github.com/Sheikhabdullah02/nodeweaver)
+- Engineering: [Gridloom](https://github.com/Sheikhabdullah02/gridloom), [Terravolt](https://github.com/Sheikhabdullah02/terravolt), [Resonaforge](https://github.com/Sheikhabdullah02/resonaforge), [Strataforge](https://github.com/Sheikhabdullah02/strataforge), [Strutwise](https://github.com/Sheikhabdullah02/strataforge/tree/main/strutwise)
+- Websites: [XTREME, a company website in 3D](https://github.com/Sheikhabdullah02/sheikhabdullah02.github.io/tree/main/case-studies/xtreme), [Academia Assistance](https://academiaassistance.com/)
+- Software and cloud: [Weftmarket](https://github.com/Sheikhabdullah02/weftmarket), [Courtlore](https://github.com/Sheikhabdullah02/courtlore), [Slotsmith](https://github.com/Sheikhabdullah02/slotsmith), [Mixtapestry](https://github.com/Sheikhabdullah02/slotsmith/tree/main/mixtapestry), [Nodeweaver](https://github.com/Sheikhabdullah02/nodeweaver)
 - Business data: [Yarraledger](https://github.com/Sheikhabdullah02/yarraledger), [Tariffquake](https://github.com/Sheikhabdullah02/tariffquake), [Ledgersmith](https://github.com/Sheikhabdullah02/ledgersmith), [Hearthcount](https://github.com/Sheikhabdullah02/hearthcount)
 
 Many of these were built or tidied with AI assistance. Their READMEs show how each was tested.
