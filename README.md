@@ -1,4 +1,4 @@
-<a href="https://sheikhabdullah-dev.github.io/"><img src="banner.svg" width="100%" alt="Sheikh Abdullah, software engineer and AI/ML developer. Building software. Developing intelligent systems. Solving real-world problems."></a>
+<a href="https://sheikhabdullah-dev.github.io/"><img src="banner.svg" width="100%" alt="Sheikh Abdullah. Software Developer, AI and Intelligent Systems. I build it, then I try to break it."></a>
 
 <p align="center">
 <a href="https://sheikhabdullah-dev.github.io/"><img src="images/button-portfolio.webp" height="36" alt="See my portfolio"></a>
@@ -6,7 +6,7 @@
 <a href="mailto:sheikhabdullah098760@gmail.com"><img src="images/button-email.webp" height="36" alt="Email me"></a>
 </p>
 
-I'm a software engineer and AI/ML developer in Karachi, Pakistan. I train models, build software and secure systems, then test them hard: a 99% score often means the test is wrong. **Tap any picture to see how it works.**
+I'm a software developer in Karachi, Pakistan, working on AI and intelligent systems. I build software, experiment with AI, and test how both behave until I know where they fail. **Tap any picture to see how it works.**
 
 ## Intelligent systems
 
