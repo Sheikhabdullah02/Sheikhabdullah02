@@ -1,4 +1,4 @@
-<a href="https://sheikhabdullah-dev.github.io/"><img src="banner.svg" width="100%" alt="Sheikh Abdullah. Software Developer, AI and Intelligent Systems. I build it, then I try to break it."></a>
+<a href="https://sheikhabdullah-dev.github.io/"><img src="images/banner.webp" width="100%" alt="Sheikh Abdullah. Software Developer, AI and Intelligent Systems. I build it. Break it. Understand it. Rebuild it. Curiosity builds. Skepticism makes it better."></a>
 
 <p align="center">
 <a href="https://sheikhabdullah-dev.github.io/"><img src="images/button-portfolio.webp" height="36" alt="See my portfolio"></a>
@@ -6,47 +6,117 @@
 <a href="mailto:sheikhabdullah098760@gmail.com"><img src="images/button-email.webp" height="36" alt="Email me"></a>
 </p>
 
-I'm a software developer and Software Head in Karachi, Pakistan, working on AI and intelligent systems. I build software, experiment with AI, and test how both behave until I know where they fail. **Tap any picture to see the code.** You can also [download my CV](https://sheikhabdullah-dev.github.io/Sheikh_Abdullah_Resume.pdf).
+I'm a software developer and Software Head in Karachi, Pakistan. I build web apps, AI models and connected devices, then test them until I know where they stop working. I studied Computer Systems Engineering at UIT University (2025). **Tap any picture to open the project.** You can also [download my CV](https://sheikhabdullah-dev.github.io/Sheikh_Abdullah_Resume.pdf).
 
-## Intelligent systems
+## Six projects to start with
 
-Assistants that show their sources, and models tested on examples they have never seen.
+<a href="https://sheikhabdullah-dev.github.io/work/xtreme/"><img src="images/xtreme.gif" width="100%" alt="The XTREME website. Scrolling opens a security camera into its parts, then follows its cable to a battery."></a>
 
-<p align="center">
-<a href="https://github.com/sheikhabdullah-dev/clausewright"><img src="images/clausewright.webp" width="380" alt="Clausewright. Policy answers with every sentence linked to its clause."></a>
-<a href="https://github.com/sheikhabdullah-dev/mirrorbeat"><img src="images/mirrorbeat.webp" width="380" alt="Mirrorbeat. Why a 99.5% heart disease score is really 82%."></a>
-</p>
-
-How they work: [Clausewright](https://sheikhabdullah-dev.github.io/work/clausewright/) and [Mirrorbeat](https://sheikhabdullah-dev.github.io/work/mirrorbeat/).
-
-## Software and systems engineering
-
-<a href="https://sheikhabdullah-dev.github.io/work/xtreme/"><img src="images/xtreme.gif" width="100%" alt="Scrolling opens a security camera into its parts, then follows its cable to a battery."></a>
-
-The redesigned site of XTREME, a security and energy company. [Open it live](https://xs-technologies.com/) or [read the case study](https://sheikhabdullah-dev.github.io/work/xtreme/).
+**XTREME**, the live website of a security and energy company. [Open it](https://xs-technologies.com/) or [read how I built it](https://sheikhabdullah-dev.github.io/work/xtreme/).
 
 <p align="center">
-<a href="https://github.com/sheikhabdullah-dev/weftmarket"><img src="images/weftmarket.webp" width="380" alt="Weftmarket. An online shop with accounts, a cart, orders and staff pages."></a>
-<a href="https://github.com/sheikhabdullah-dev/terravolt"><img src="images/terravolt.webp" width="380" alt="Terravolt. My energy meter reading 189 volts and 1.14 amps."></a>
+<a href="https://github.com/sheikhabdullah-dev/clausewright"><img src="images/clausewright.webp" width="410" alt="Clausewright. The right policy clause was in the top three for 23 of 24 answerable questions."></a>
+<a href="https://github.com/sheikhabdullah-dev/mirrorbeat"><img src="images/mirrorbeat.webp" width="410" alt="Mirrorbeat. A heart disease score fell from 99.5% to 82.9% once each patient was counted once."></a>
+<a href="https://github.com/sheikhabdullah-dev/breachwright"><img src="images/breachwright.webp" width="410" alt="Breachwright. Two web apps broken into and repaired, with 23,116 guesses blocked."></a>
+<a href="https://github.com/sheikhabdullah-dev/packetarium"><img src="images/packetarium.webp" width="410" alt="Packetarium. Ten attack detectors compared. On a harder test with new kinds of attack, the best fell from 99% to 82%."></a>
 </p>
 
-## Security and applied research
+<a href="https://github.com/sheikhabdullah-dev/terravolt"><img src="images/terravolt.webp" width="100%" alt="IoT-based Smart Energy Meter System, built under my supervision. It has a phone app with alerts and remote switch-off, and still needs calibrating."></a>
 
-I start with a question and report the answer, even when it is "no difference".
+How they work: [Clausewright](https://sheikhabdullah-dev.github.io/work/clausewright/), [Mirrorbeat](https://sheikhabdullah-dev.github.io/work/mirrorbeat/), [Breachwright](https://sheikhabdullah-dev.github.io/work/breachwright/), [the smart energy meter](https://sheikhabdullah-dev.github.io/work/terravolt/), [Packetarium](https://sheikhabdullah-dev.github.io/work/packetarium/).
+
+## All 54 projects
+
+Every picture shows a real result or screen from the project.
+
+<img src="images/field-ai.webp" width="100%" alt="AI and machine learning. Assistants that show their sources, and models tested on data they never saw.">
 
 <p align="center">
-<a href="https://github.com/sheikhabdullah-dev/breachwright"><img src="images/breachwright.webp" width="380" alt="Breachwright. Breaks into weak web apps, then fixes them."></a>
-<a href="https://github.com/sheikhabdullah-dev/packetarium"><img src="images/packetarium.webp" width="380" alt="Packetarium. Ten attack detectors: 99% on a random split, 82% on the official test file."></a>
-<a href="https://github.com/sheikhabdullah-dev/ripplecortex"><img src="images/ripplecortex.webp" width="380" alt="Ripplecortex. Maps of fast brain ripples in epilepsy."></a>
-<a href="https://github.com/sheikhabdullah-dev/meshwright"><img src="images/smart-home.webp" width="380" alt="Meshwright. A smart home, smoke alarm and office network in Cisco Packet Tracer."></a>
+<a href="https://github.com/sheikhabdullah-dev/socratide"><img src="images/cards/socratide.webp" width="272" alt="Socratide. A Python tutor that gives hints first. Python, JavaScript."></a>
+<a href="https://github.com/sheikhabdullah-dev/clausewright"><img src="images/cards/clausewright.webp" width="272" alt="Clausewright. Policy answers linked to the exact clause. Python, BM25 search, Gemini, pypdf."></a>
+<a href="https://github.com/sheikhabdullah-dev/glucosentinel"><img src="images/cards/glucosentinel.webp" width="272" alt="Glucosentinel. Diabetes risk models. Python, scikit-learn, XGBoost, pandas, SciPy."></a>
+<a href="https://github.com/sheikhabdullah-dev/mirrorbeat"><img src="images/cards/mirrorbeat.webp" width="272" alt="Mirrorbeat. Why a 99% score was wrong. Python, scikit-learn, pandas, Matplotlib."></a>
+<a href="https://github.com/sheikhabdullah-dev/proofreel"><img src="images/cards/proofreel.webp" width="272" alt="Proofreel. Video summaries checked against the words. Python, Streamlit, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/affectometer"><img src="images/cards/affectometer.webp" width="272" alt="Affectometer. Can AI read emotions in text? Python, Llama 3, Jupyter."></a>
+<a href="https://github.com/sheikhabdullah-dev/reelverdict"><img src="images/cards/reelverdict.webp" width="272" alt="Reelverdict. Tells good film reviews from bad ones. Python, TensorFlow, scikit-learn, pandas."></a>
+<a href="https://github.com/sheikhabdullah-dev/reelverdict/tree/main/shop-reviews"><img src="images/cards/shop-reviews.webp" width="272" alt="Shop reviews. Do review words match the stars? Python, Apache Spark, VADER."></a>
+<a href="https://github.com/sheikhabdullah-dev/cardiokin"><img src="images/cards/cardiokin.webp" width="272" alt="Cardiokin. Heart disease, judged by similar patients. Python, scikit-learn, pandas."></a>
+<a href="https://github.com/sheikhabdullah-dev/motorvouch"><img src="images/cards/motorvouch.webp" width="272" alt="Motorvouch. Predicts which cars buyers accept. Python, scikit-learn, pandas."></a>
+<a href="https://github.com/sheikhabdullah-dev/marginalia"><img src="images/cards/marginalia.webp" width="272" alt="Marginalia. How a support vector machine decides. Python, scikit-learn, pandas."></a>
+<a href="https://github.com/sheikhabdullah-dev/ionowarden"><img src="images/cards/ionowarden.webp" width="272" alt="Ionowarden. Sorts useful radar signals from noise. Python, XGBoost, scikit-learn, pandas."></a>
 </p>
 
-How they work: [Breachwright](https://sheikhabdullah-dev.github.io/work/breachwright/), [Ripplecortex](https://sheikhabdullah-dev.github.io/work/ripplecortex/), [Terravolt](https://sheikhabdullah-dev.github.io/work/terravolt/) and [Nodeweaver](https://sheikhabdullah-dev.github.io/work/nodeweaver/).
+<img src="images/field-security.webp" width="100%" alt="Cybersecurity and networks. Break in, repair it, and prove that the attack stays out.">
+
+<p align="center">
+<a href="https://github.com/sheikhabdullah-dev/wardencraft"><img src="images/cards/wardencraft.webp" width="272" alt="Wardencraft. File checks and safe sign-in. Python, SHA-256, EXIF, Pillow, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/intruvane"><img src="images/cards/intruvane.webp" width="272" alt="Intruvane. Do alert rules help an AI detector? Python, XGBoost, Snort, scikit-learn, SHAP."></a>
+<a href="https://github.com/sheikhabdullah-dev/palisentry"><img src="images/cards/palisentry.webp" width="272" alt="Palisentry. Finds and blocks known threats on Linux. Bash, nftables, Linux."></a>
+<a href="https://github.com/sheikhabdullah-dev/breachwright"><img src="images/cards/breachwright.webp" width="272" alt="Breachwright. Breaks into web apps, then fixes them. Python, Flask, Hydra, SQLMap, SQLite, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/ironquill"><img src="images/cards/ironquill.webp" width="272" alt="Ironquill. A weak blog made safe. PHP, Laravel, SQLite."></a>
+<a href="https://github.com/sheikhabdullah-dev/packetarium"><img src="images/cards/packetarium.webp" width="272" alt="Packetarium. Ten attack detectors compared. Python, scikit-learn, TensorFlow, pandas, SHAP."></a>
+<a href="https://github.com/sheikhabdullah-dev/fiduciward"><img src="images/cards/fiduciward.webp" width="272" alt="Fiduciward. Guardrails for a bank chatbot. Python, scikit-learn, pandas, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/meshwright"><img src="images/cards/smart-home.webp" width="272" alt="Smart home. A house that reacts by itself. Cisco Packet Tracer, IoT."></a>
+<a href="https://github.com/sheikhabdullah-dev/meshwright"><img src="images/cards/office-network.webp" width="272" alt="Office network. Four departments, kept apart. Cisco Packet Tracer, VLANs, DHCP, Access lists, SSH."></a>
+<a href="https://github.com/sheikhabdullah-dev/meshwright"><img src="images/cards/smoke-alarm.webp" width="272" alt="Smoke alarm. An alarm that reacts in steps. Cisco Packet Tracer, IoT."></a>
+<a href="https://github.com/sheikhabdullah-dev/nodeweaver"><img src="images/cards/nodeweaver.webp" width="272" alt="Nodeweaver. Three Azure machines working as one. Azure, Python, MPI, Linux, NumPy."></a>
+</p>
+
+<img src="images/field-apps.webp" width="100%" alt="Web and apps. Shops, booking systems and live company sites.">
+
+<p align="center">
+<a href="https://xs-technologies.com/"><img src="images/cards/xtreme-website.webp" width="272" alt="XTREME website. A company site that opens products in 3D. three.js, JavaScript, PHP."></a>
+<a href="https://github.com/sheikhabdullah-dev/weftmarket"><img src="images/cards/weftmarket.webp" width="272" alt="Weftmarket. An online clothes shop with live stock. React, Node.js, MySQL, Express, JWT."></a>
+<a href="https://github.com/sheikhabdullah-dev/courtlore"><img src="images/cards/courtlore.webp" width="272" alt="Courtlore. A basketball league site. React, Node.js, MySQL, Express."></a>
+<a href="https://academiaassistance.com/"><img src="images/cards/academia-assistance.webp" width="272" alt="Academia Assistance. A study support website. WordPress, Elementor."></a>
+<a href="https://github.com/sheikhabdullah-dev/slotsmith"><img src="images/cards/slotsmith.webp" width="272" alt="Slotsmith. Class bookings for a leisure centre. Java."></a>
+<a href="https://github.com/sheikhabdullah-dev/slotsmith/tree/main/mixtapestry"><img src="images/cards/mixtapestry.webp" width="272" alt="Mixtapestry. Playlists in the terminal. Java."></a>
+<a href="https://saha-circle-care.base44.app/"><img src="images/cards/garment-care-app.webp" width="272" alt="Garment care app. Loyalty for repairing clothes. Base44."></a>
+<a href="https://sheikhabdullah-dev.github.io/#all-projects"><img src="images/cards/na-la-yuk-clothing.webp" width="272" alt="Na La Yuk Clothing. Design your own streetwear. Web prototype."></a>
+</p>
+
+<img src="images/field-data.webp" width="100%" alt="Data and business. Clean data, fair tests and answers a business can use.">
+
+<p align="center">
+<a href="https://github.com/sheikhabdullah-dev/exitlume"><img src="images/cards/exitlume.webp" width="272" alt="Exitlume. Why staff are leaving. Tableau."></a>
+<a href="https://github.com/sheikhabdullah-dev/cartomancer"><img src="images/cards/cartomancer.webp" width="272" alt="Cartomancer. Will a shopper buy what is in the cart? Python, PySpark, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/yarraledger"><img src="images/cards/yarraledger.webp" width="272" alt="Yarraledger. What drives Melbourne prices. Python, pandas, SciPy, seaborn."></a>
+<a href="https://github.com/sheikhabdullah-dev/tariffquake"><img src="images/cards/tariffquake.webp" width="272" alt="Tariffquake. The FTSE 100 in the April 2025 shock. Excel."></a>
+<a href="https://github.com/sheikhabdullah-dev/sextant"><img src="images/cards/sextant.webp" width="272" alt="Sextant. Six datasets with hidden traps. Python, pandas, Matplotlib."></a>
+<a href="https://github.com/sheikhabdullah-dev/hearthcount"><img src="images/cards/hearthcount.webp" width="272" alt="Hearthcount. A town census turned into planning facts. Python, pandas, Matplotlib."></a>
+<a href="https://github.com/sheikhabdullah-dev/ledgersmith"><img src="images/cards/ledgersmith.webp" width="272" alt="Ledgersmith. Excel models for business decisions. Excel, MS Project."></a>
+</p>
+
+<img src="images/field-matlab.webp" width="100%" alt="MATLAB and engineering. Brain signals, circuits, power, radio and structures.">
+
+<p align="center">
+<a href="https://github.com/sheikhabdullah-dev/ripplecortex"><img src="images/cards/ripplecortex.webp" width="272" alt="Ripplecortex. Brain ripples in epilepsy. MATLAB, EEGLAB."></a>
+<a href="https://github.com/sheikhabdullah-dev/crestfall"><img src="images/cards/crestfall.webp" width="272" alt="Crestfall. A rally car over a crest. MATLAB."></a>
+<a href="https://github.com/sheikhabdullah-dev/siftwave"><img src="images/cards/siftwave.webp" width="272" alt="Siftwave. Cleaning a noisy signal. MATLAB, C."></a>
+<a href="https://github.com/sheikhabdullah-dev/crosstide"><img src="images/cards/crosstide.webp" width="272" alt="Crosstide. When two radio signals collide. MATLAB."></a>
+<a href="https://github.com/sheikhabdullah-dev/voltreserve"><img src="images/cards/voltreserve.webp" width="272" alt="Voltreserve. Batteries for a car and a home. MATLAB."></a>
+<a href="https://github.com/sheikhabdullah-dev/resonaforge"><img src="images/cards/resonaforge.webp" width="272" alt="Resonaforge. A 2.5 GHz antenna and an oscillator. Ansys HFSS, Multisim."></a>
+<a href="https://github.com/sheikhabdullah-dev/gridloom"><img src="images/cards/gridloom.webp" width="272" alt="Gridloom. Weak spots in a power network. Python, NumPy, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/fulgurguard"><img src="images/cards/fulgurguard.webp" width="272" alt="Fulgurguard. Solar power in a lightning strike. MATLAB, Simulink."></a>
+<a href="https://github.com/sheikhabdullah-dev/terravolt/tree/main/energy-meter"><img src="images/cards/iot-based-smart-energy-meter-system.webp" width="272" alt="IoT-based Smart Energy Meter System. Shows what electricity costs while you use it. C++, ESP32, ZMPT101B, SCT-013, 16x2 display."></a>
+<a href="https://github.com/sheikhabdullah-dev/terravolt/tree/main/irrigation"><img src="images/cards/smart-watering-system.webp" width="272" alt="Smart watering system. Waters plants only when the soil is dry. C++, Arduino."></a>
+<a href="https://github.com/sheikhabdullah-dev/strataforge"><img src="images/cards/strataforge.webp" width="272" alt="Strataforge. Stronger 3D prints. Python, pandas, SciPy."></a>
+<a href="https://github.com/sheikhabdullah-dev/strataforge/tree/main/strutwise"><img src="images/cards/strutwise.webp" width="272" alt="Strutwise. Will a steel frame hold? Python, Tekla Tedds."></a>
+</p>
+
+<img src="images/field-vision.webp" width="100%" alt="Images and vision. Reading house numbers, and what vision AI costs in energy.">
+
+<p align="center">
+<a href="https://github.com/sheikhabdullah-dev/numeralith"><img src="images/cards/numeralith.webp" width="272" alt="Numeralith. Reads house numbers. Python, TensorFlow, NumPy."></a>
+<a href="https://github.com/sheikhabdullah-dev/tiltscape"><img src="images/cards/tiltscape.webp" width="272" alt="Tiltscape. Do altered photos help? Python, TensorFlow."></a>
+<a href="https://github.com/sheikhabdullah-dev/joulethrift"><img src="images/cards/joulethrift.webp" width="272" alt="Joulethrift. The energy cost of vision AI. Python, PyTorch, CodeCarbon, timm."></a>
+<a href="https://github.com/sheikhabdullah-dev/foldatlas"><img src="images/cards/foldatlas.webp" width="272" alt="Foldatlas. 8 million origami patterns, cleaned for AI. Python, NumPy, HDF5, NetworkX, pytest."></a>
+</p>
 
 ## Writing
 
 - [Why a 99.5% heart disease score was really about 82%](https://sheikhabdullah-dev.github.io/notes/leaky-heart-disease-score/)
-- [Why 99% became 82% when the attacks were new](https://sheikhabdullah-dev.github.io/notes/attack-detectors-and-new-attacks/)
+- [Why 99% became 82% on a harder test](https://sheikhabdullah-dev.github.io/notes/attack-detectors-and-new-attacks/)
 - [Fixing SQL injection and keeping it fixed](https://sheikhabdullah-dev.github.io/notes/fixing-sql-injection-and-keeping-it-fixed/)
 
 ## What I work with
@@ -55,22 +125,5 @@ How they work: [Breachwright](https://sheikhabdullah-dev.github.io/work/breachwr
 - **Software:** JavaScript, TypeScript, React, Node.js, C++, C#, Java, PHP, Laravel, Odoo, PostgreSQL, MySQL
 - **Security and networks:** Linux, Cisco Packet Tracer, Wireshark, Nmap, Snort, Kali Linux, Hydra, SQLMap
 - **Cloud, devices and signals:** Azure, Docker, ESP32, Arduino, MATLAB, EEGLAB, Simulink, Muse 2
-
-<details>
-<summary><b>All my projects by subject</b></summary>
-
-<br>
-
-- Data and AI: [Exitlume](https://github.com/sheikhabdullah-dev/exitlume), [Cartomancer](https://github.com/sheikhabdullah-dev/cartomancer), [Affectometer](https://github.com/sheikhabdullah-dev/affectometer), [Reelverdict](https://github.com/sheikhabdullah-dev/reelverdict), [Shop reviews](https://github.com/sheikhabdullah-dev/reelverdict/tree/main/shop-reviews), [Sextant](https://github.com/sheikhabdullah-dev/sextant), [Marginalia](https://github.com/sheikhabdullah-dev/marginalia), [Motorvouch](https://github.com/sheikhabdullah-dev/motorvouch), [Cardiokin](https://github.com/sheikhabdullah-dev/cardiokin), [Ionowarden](https://github.com/sheikhabdullah-dev/ionowarden)
-- Images and vision: [Numeralith](https://github.com/sheikhabdullah-dev/numeralith), [Tiltscape](https://github.com/sheikhabdullah-dev/tiltscape), [Joulethrift](https://github.com/sheikhabdullah-dev/joulethrift), [Foldatlas](https://github.com/sheikhabdullah-dev/foldatlas)
-- Assistants, research and security: [Socratide](https://github.com/sheikhabdullah-dev/socratide), [Clausewright](https://github.com/sheikhabdullah-dev/clausewright), [Proofreel](https://github.com/sheikhabdullah-dev/proofreel), [Ripplecortex](https://github.com/sheikhabdullah-dev/ripplecortex), [Glucosentinel](https://github.com/sheikhabdullah-dev/glucosentinel), [Mirrorbeat](https://github.com/sheikhabdullah-dev/mirrorbeat), [Packetarium](https://github.com/sheikhabdullah-dev/packetarium), [Wardencraft](https://github.com/sheikhabdullah-dev/wardencraft), [Breachwright](https://github.com/sheikhabdullah-dev/breachwright), [Meshwright](https://github.com/sheikhabdullah-dev/meshwright)
-- Security: [Palisentry](https://github.com/sheikhabdullah-dev/palisentry), [Intruvane](https://github.com/sheikhabdullah-dev/intruvane), [Fiduciward](https://github.com/sheikhabdullah-dev/fiduciward), [Ironquill](https://github.com/sheikhabdullah-dev/ironquill)
-- MATLAB: [Crestfall](https://github.com/sheikhabdullah-dev/crestfall), [Siftwave](https://github.com/sheikhabdullah-dev/siftwave), [Crosstide](https://github.com/sheikhabdullah-dev/crosstide), [Voltreserve](https://github.com/sheikhabdullah-dev/voltreserve), [Fulgurguard](https://github.com/sheikhabdullah-dev/fulgurguard)
-- Engineering: [Gridloom](https://github.com/sheikhabdullah-dev/gridloom), [Terravolt](https://github.com/sheikhabdullah-dev/terravolt), [Resonaforge](https://github.com/sheikhabdullah-dev/resonaforge), [Strataforge](https://github.com/sheikhabdullah-dev/strataforge), [Strutwise](https://github.com/sheikhabdullah-dev/strataforge/tree/main/strutwise)
-- Websites: [XTREME, a company website in 3D](https://sheikhabdullah-dev.github.io/work/xtreme/), [Academia Assistance](https://academiaassistance.com/)
-- Software and cloud: [Weftmarket](https://github.com/sheikhabdullah-dev/weftmarket), [Courtlore](https://github.com/sheikhabdullah-dev/courtlore), [Slotsmith](https://github.com/sheikhabdullah-dev/slotsmith), [Mixtapestry](https://github.com/sheikhabdullah-dev/slotsmith/tree/main/mixtapestry), [Nodeweaver](https://github.com/sheikhabdullah-dev/nodeweaver)
-- Business data: [Yarraledger](https://github.com/sheikhabdullah-dev/yarraledger), [Tariffquake](https://github.com/sheikhabdullah-dev/tariffquake), [Ledgersmith](https://github.com/sheikhabdullah-dev/ledgersmith), [Hearthcount](https://github.com/sheikhabdullah-dev/hearthcount)
-
-</details>
 
 Many of these were built or tidied with AI assistance. Their READMEs show how each was tested.
