@@ -27,7 +27,7 @@ I'm a software developer and Software Head in Karachi, Pakistan. I studied Compu
 
 How they work: [Clausewright](https://sheikhabdullah-dev.github.io/work/clausewright/), [Mirrorbeat](https://sheikhabdullah-dev.github.io/work/mirrorbeat/), [Breachwright](https://sheikhabdullah-dev.github.io/work/breachwright/), [the smart energy meter](https://sheikhabdullah-dev.github.io/work/terravolt/), [Packetarium](https://sheikhabdullah-dev.github.io/work/packetarium/).
 
-## All 54 projects
+## All 56 projects
 
 Every picture shows a real result or screen from the project.
 
@@ -55,6 +55,7 @@ Every picture shows a real result or screen from the project.
 <a href="https://github.com/sheikhabdullah-dev/intruvane"><img src="images/cards/intruvane.webp" width="272" alt="Intruvane. Do alert rules help an AI detector? Python, XGBoost, Snort, scikit-learn, SHAP."></a>
 <a href="https://github.com/sheikhabdullah-dev/palisentry"><img src="images/cards/palisentry.webp" width="272" alt="Palisentry. Finds and blocks known threats on Linux. Bash, nftables, Linux."></a>
 <a href="https://github.com/sheikhabdullah-dev/breachwright"><img src="images/cards/breachwright.webp" width="272" alt="Breachwright. Breaks into web apps, then fixes them. Python, Flask, Hydra, SQLMap, SQLite, pytest."></a>
+<a href="https://github.com/sheikhabdullah-dev/portlantern"><img src="images/cards/portlantern.webp" width="272" alt="Portlantern. Finds the doors a server left open. Flask, React, Nmap, Python."></a>
 <a href="https://github.com/sheikhabdullah-dev/ironquill"><img src="images/cards/ironquill.webp" width="272" alt="Ironquill. A weak blog made safe. PHP, Laravel, SQLite."></a>
 <a href="https://github.com/sheikhabdullah-dev/packetarium"><img src="images/cards/packetarium.webp" width="272" alt="Packetarium. Ten attack detectors compared. Python, scikit-learn, TensorFlow, pandas, SHAP."></a>
 <a href="https://github.com/sheikhabdullah-dev/fiduciward"><img src="images/cards/fiduciward.webp" width="272" alt="Fiduciward. Guardrails for a bank chatbot. Python, scikit-learn, pandas, pytest."></a>
@@ -106,9 +107,10 @@ Every picture shows a real result or screen from the project.
 <a href="https://github.com/sheikhabdullah-dev/strataforge/tree/main/strutwise"><img src="images/cards/strutwise.webp" width="272" alt="Strutwise. Will a steel frame hold? Python, Tekla Tedds."></a>
 </p>
 
-<img src="images/field-vision.webp" width="100%" alt="Images and vision. Reading house numbers, and what vision AI costs in energy.">
+<img src="images/field-vision.webp" width="100%" alt="Images and vision. Reading house numbers, counting traffic, and what vision AI costs in energy.">
 
 <p align="center">
+<a href="https://github.com/sheikhabdullah-dev/junctura"><img src="images/cards/junctura.webp" width="272" alt="Junctura. Traffic lights that follow the traffic. Django, OpenCV, PostgreSQL, Python."></a>
 <a href="https://github.com/sheikhabdullah-dev/numeralith"><img src="images/cards/numeralith.webp" width="272" alt="Numeralith. Reads house numbers. Python, TensorFlow, NumPy."></a>
 <a href="https://github.com/sheikhabdullah-dev/tiltscape"><img src="images/cards/tiltscape.webp" width="272" alt="Tiltscape. Do altered photos help? Python, TensorFlow."></a>
 <a href="https://github.com/sheikhabdullah-dev/joulethrift"><img src="images/cards/joulethrift.webp" width="272" alt="Joulethrift. The energy cost of vision AI. Python, PyTorch, CodeCarbon, timm."></a>
