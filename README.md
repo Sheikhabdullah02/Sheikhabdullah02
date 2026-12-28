@@ -8,7 +8,7 @@
 
 I have a habit of asking one question too many. A business problem can lead me into building an application, a curious pattern can turn into an AI experiment, and a brain signal can send me down a biomedical rabbit hole. I follow the trail and build things along the way. Before long, I’m trying my hardest to break them, questioning the results and finding things I wasn’t even looking for. I guess I just have trouble leaving things unexplored.
 
-I'm a software developer and Software Head in Karachi, Pakistan. I studied Computer Systems Engineering at UIT University (2025). **Tap any picture to open the project.** You can also [download my CV](https://sheikhabdullah-dev.github.io/Sheikh_Abdullah_Resume.pdf).
+I'm a software developer and Software Head in Karachi, Pakistan. I studied Computer Systems Engineering at UIT-NED (2025). **Tap any picture to open the project.** You can also [download my CV](https://sheikhabdullah-dev.github.io/Sheikh_Abdullah_Resume.pdf).
 
 ## Six projects to start with
 
