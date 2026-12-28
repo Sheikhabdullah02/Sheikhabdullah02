@@ -6,9 +6,30 @@
 <a href="mailto:sheikhabdullah098760@gmail.com"><img src="images/button-email.webp" height="36" alt="Email me"></a>
 </p>
 
+<p align="center">
+<img src="https://img.shields.io/badge/AI-E8442E?style=for-the-badge" alt="AI">
+<img src="https://img.shields.io/badge/Data%20science-0F4A3D?style=for-the-badge" alt="Data science">
+<img src="https://img.shields.io/badge/Cyber%20security-E8442E?style=for-the-badge" alt="Cyber security">
+<img src="https://img.shields.io/badge/Cloud-0F4A3D?style=for-the-badge" alt="Cloud">
+</p>
+
 I have a habit of asking one question too many. A business problem can lead me into building an application, a curious pattern can turn into an AI experiment, and a brain signal can send me down a biomedical rabbit hole. I follow the trail and build things along the way. Before long, I’m trying my hardest to break them, questioning the results and finding things I wasn’t even looking for. I guess I just have trouble leaving things unexplored.
 
 I'm a software developer and Software Head in Karachi, Pakistan. I studied Computer Systems Engineering at UIT-NED (2025). **Tap any picture to open the project.** You can also [download my CV](https://sheikhabdullah-dev.github.io/Sheikh_Abdullah_Resume.pdf).
+
+## Open source
+
+Tools you can install and use:
+
+- **[Splitwarden](https://github.com/sheikhabdullah-dev/splitwarden)** finds rows, groups and dates that leak between the splits of a dataset. [![Tests](https://github.com/sheikhabdullah-dev/splitwarden/actions/workflows/tests.yml/badge.svg)](https://github.com/sheikhabdullah-dev/splitwarden/actions/workflows/tests.yml)
+- **[Digitleak](https://github.com/sheikhabdullah-dev/digitleak)** finds the line where a NumPy calculation loses its correct digits. [![Tests](https://github.com/sheikhabdullah-dev/digitleak/actions/workflows/ci.yml/badge.svg)](https://github.com/sheikhabdullah-dev/digitleak/actions/workflows/ci.yml)
+- **[Rampartproof](https://github.com/sheikhabdullah-dev/rampartproof)** proves what an nftables firewall allows, and checks the answer against the Linux kernel. [![Tests](https://github.com/sheikhabdullah-dev/rampartproof/actions/workflows/ci.yml/badge.svg)](https://github.com/sheikhabdullah-dev/rampartproof/actions/workflows/ci.yml)
+- **[Mutant RTL](https://github.com/sheikhabdullah-dev/mutant-rtl)** finds the bugs a Verilog testbench misses, and writes tests that catch them. [![Tests](https://github.com/sheikhabdullah-dev/mutant-rtl/actions/workflows/ci.yml/badge.svg)](https://github.com/sheikhabdullah-dev/mutant-rtl/actions/workflows/ci.yml)
+
+Fixes I sent to [SHAP](https://github.com/shap/shap), a library that explains machine learning models, and where each one stands:
+
+- Stops one constant output from turning every value into NaN. [![State of pull request 5484](https://img.shields.io/github/pulls/detail/state/shap/shap/5484?style=flat-square&label=shap%20%235484)](https://github.com/shap/shap/pull/5484)
+- Stops the exact explainer from crashing with grouped features and a logit link. [![State of pull request 5492](https://img.shields.io/github/pulls/detail/state/shap/shap/5492?style=flat-square&label=shap%20%235492)](https://github.com/shap/shap/pull/5492)
 
 ## Six projects to start with
 
@@ -125,9 +146,61 @@ Every picture shows a real result or screen from the project.
 
 ## What I work with
 
-- **AI and data:** Python, PyTorch, scikit-learn, TensorFlow, XGBoost, pandas, SQL, Tableau, Power BI
-- **Software:** JavaScript, TypeScript, React, Node.js, C++, C#, Java, PHP, Laravel, Odoo, PostgreSQL, MySQL
-- **Security and networks:** Linux, Cisco Packet Tracer, Wireshark, Nmap, Snort, Kali Linux, Hydra, SQLMap
-- **Cloud, devices and signals:** Azure, Docker, ESP32, Arduino, MATLAB, EEGLAB, Simulink, Muse 2
+**AI and data**
+
+<p>
+<img src="https://img.shields.io/badge/Python-0F4A3D?style=flat-square&logo=python&logoColor=E6E1C5" alt="Python">
+<img src="https://img.shields.io/badge/PyTorch-0F4A3D?style=flat-square&logo=pytorch&logoColor=E6E1C5" alt="PyTorch">
+<img src="https://img.shields.io/badge/scikit--learn-0F4A3D?style=flat-square&logo=scikitlearn&logoColor=E6E1C5" alt="scikit-learn">
+<img src="https://img.shields.io/badge/TensorFlow-0F4A3D?style=flat-square&logo=tensorflow&logoColor=E6E1C5" alt="TensorFlow">
+<img src="https://img.shields.io/badge/XGBoost-0F4A3D?style=flat-square" alt="XGBoost">
+<img src="https://img.shields.io/badge/pandas-0F4A3D?style=flat-square&logo=pandas&logoColor=E6E1C5" alt="pandas">
+<img src="https://img.shields.io/badge/SQL-0F4A3D?style=flat-square" alt="SQL">
+<img src="https://img.shields.io/badge/Tableau-0F4A3D?style=flat-square" alt="Tableau">
+<img src="https://img.shields.io/badge/Power%20BI-0F4A3D?style=flat-square" alt="Power BI">
+</p>
+
+**Software**
+
+<p>
+<img src="https://img.shields.io/badge/JavaScript-0F4A3D?style=flat-square&logo=javascript&logoColor=E6E1C5" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-0F4A3D?style=flat-square&logo=typescript&logoColor=E6E1C5" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-0F4A3D?style=flat-square&logo=react&logoColor=E6E1C5" alt="React">
+<img src="https://img.shields.io/badge/Node.js-0F4A3D?style=flat-square&logo=nodedotjs&logoColor=E6E1C5" alt="Node.js">
+<img src="https://img.shields.io/badge/C%2B%2B-0F4A3D?style=flat-square&logo=cplusplus&logoColor=E6E1C5" alt="C++">
+<img src="https://img.shields.io/badge/C%23-0F4A3D?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/Java-0F4A3D?style=flat-square" alt="Java">
+<img src="https://img.shields.io/badge/PHP-0F4A3D?style=flat-square&logo=php&logoColor=E6E1C5" alt="PHP">
+<img src="https://img.shields.io/badge/Laravel-0F4A3D?style=flat-square&logo=laravel&logoColor=E6E1C5" alt="Laravel">
+<img src="https://img.shields.io/badge/Odoo-0F4A3D?style=flat-square&logo=odoo&logoColor=E6E1C5" alt="Odoo">
+<img src="https://img.shields.io/badge/PostgreSQL-0F4A3D?style=flat-square&logo=postgresql&logoColor=E6E1C5" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-0F4A3D?style=flat-square&logo=mysql&logoColor=E6E1C5" alt="MySQL">
+</p>
+
+**Security and networks**
+
+<p>
+<img src="https://img.shields.io/badge/Linux-0F4A3D?style=flat-square&logo=linux&logoColor=E6E1C5" alt="Linux">
+<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0F4A3D?style=flat-square&logo=cisco&logoColor=E6E1C5" alt="Cisco Packet Tracer">
+<img src="https://img.shields.io/badge/Wireshark-0F4A3D?style=flat-square&logo=wireshark&logoColor=E6E1C5" alt="Wireshark">
+<img src="https://img.shields.io/badge/Nmap-0F4A3D?style=flat-square" alt="Nmap">
+<img src="https://img.shields.io/badge/Snort-0F4A3D?style=flat-square&logo=snort&logoColor=E6E1C5" alt="Snort">
+<img src="https://img.shields.io/badge/Kali%20Linux-0F4A3D?style=flat-square&logo=kalilinux&logoColor=E6E1C5" alt="Kali Linux">
+<img src="https://img.shields.io/badge/Hydra-0F4A3D?style=flat-square" alt="Hydra">
+<img src="https://img.shields.io/badge/SQLMap-0F4A3D?style=flat-square" alt="SQLMap">
+</p>
+
+**Cloud, devices and signals**
+
+<p>
+<img src="https://img.shields.io/badge/Azure-0F4A3D?style=flat-square" alt="Azure">
+<img src="https://img.shields.io/badge/Docker-0F4A3D?style=flat-square&logo=docker&logoColor=E6E1C5" alt="Docker">
+<img src="https://img.shields.io/badge/ESP32-0F4A3D?style=flat-square&logo=espressif&logoColor=E6E1C5" alt="ESP32">
+<img src="https://img.shields.io/badge/Arduino-0F4A3D?style=flat-square&logo=arduino&logoColor=E6E1C5" alt="Arduino">
+<img src="https://img.shields.io/badge/MATLAB-0F4A3D?style=flat-square" alt="MATLAB">
+<img src="https://img.shields.io/badge/EEGLAB-0F4A3D?style=flat-square" alt="EEGLAB">
+<img src="https://img.shields.io/badge/Simulink-0F4A3D?style=flat-square" alt="Simulink">
+<img src="https://img.shields.io/badge/Muse%202-0F4A3D?style=flat-square" alt="Muse 2">
+</p>
 
 Many of these were built or tidied with AI assistance. Their READMEs show how each was tested.
